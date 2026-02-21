@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Krishna Gavali | IT Student</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+            border-bottom: 2px solid #cdb4db;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1 style="color:#1d3557;">Krishna Gavali</h1> <!-- Inline CSS -->
+        <p class="designation">IT Engineering Student | VESIT, Chembur</p>
+    </header>
+
+    <!-- PROFILE SECTION -->
+    <section class="profile">
+        <img src="WhatsApp Image 2026-02-04 at 11.45.12 PM.jpeg" alt="Profile Photo">
+
+        <div class="description">
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I am an Information Technology student at Vivekanand Education Society’s Institute of Technology (VESIT), Chembur.
+                I have a strong interest in software development, system design, and emerging technologies.
+                My goal is to build scalable, efficient, and meaningful tech solutions that solve real-world problems.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTENT SECTIONS -->
+    <section class="content">
+
+        <div class="card">
+            <h2 class="section-title">Hobbies</h2>
+            <ul>
+                <li>Exploring new technologies</li>
+                <li>Content creation & video editing</li>
+                <li>Reading about startups and innovation</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2 class="section-title">Passion</h2>
+            <p>
+                I am passionate about problem-solving through code, building projects,
+                and continuously improving my technical and analytical skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2 class="section-title">Past Work</h2>
+            <p>
+                • Academic mini-projects in web development<br>
+                • Hackathon prototype development<br>
+                • Hands-on practice with HTML, CSS, Java, and system concepts
+            </p>
+        </div>
+
+        <div class="card">
+            <h2 class="section-title">Social Life</h2>
+            <p>
+                Actively involved in college activities, group projects,
+                and collaborative learning environments.
+            </p>
+        </div>
+
+        <!-- DOM MANIPULATION PRACTICAL -->
+<div class="card">
+  <h2 class="section-title">DOM Manipulation Practice</h2>
+
+  <!-- 1. Change Paragraph Text -->
+  <p id="demoText">This text will change when you click the button.</p>
+  <button onclick="changeText()">Change Text</button>
+
+  <hr><br>
+
+  <!-- 2 & 3. Dynamic List -->
+  <h3>Dynamic List</h3>
+  <ul id="dynamicList"></ul>
+  <button onclick="addItem()">Add Item</button>
+  <button onclick="removeItem()">Remove Last Item</button>
+
+  <hr><br>
+
+  <!-- 4. Background Color Changer -->
+  <h3>Change Background Color</h3>
+  <button onclick="changeBg('lightblue')">Blue</button>
+  <button onclick="changeBg('lightgreen')">Green</button>
+  <button onclick="changeBg('lightcoral')">Coral</button>
+  <button onclick="changeBg('#f8edeb')">Default</button>
+</div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Connect with me</p>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/" target="_blank">GitHub</a>
+    </footer>
+
+    <script>
+  // 1. Change paragraph text
+  function changeText() {
+    document.getElementById("demoText").innerText =
+      "Text changed successfully using DOM manipulation!";
+  }
+
+  // 2. Add list item dynamically
+  let count = 1;
+  function addItem() {
+    let li = document.createElement("li");
+    li.innerText = "New Item " + count;
+    document.getElementById("dynamicList").appendChild(li);
+    count++;
+  }
+
+  // 3. Remove last list item
+  function removeItem() {
+    let list = document.getElementById("dynamicList");
+    if (list.lastChild) {
+      list.removeChild(list.lastChild);
+      count--;
+    }
+  }
+
+  // 4. Change background color
+  function changeBg(color) {
+    document.body.style.backgroundColor = color;
+  }
+</script>
+
+</body>
+</html>
